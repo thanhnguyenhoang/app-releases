@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-11-18",
-  "proxy_enabled": true,
+  "updated_at": "2026-11-30",
+  "proxy_enabled": false,
   "worker_proxy_url": "https://sports-proxy.thanh-nguyenhoang12.workers.dev",
   "providers": {
     "xoilac": {
@@ -32,7 +32,8 @@
       "primary": "https://nembientv.com"
     },
     "phalang": {
-      "primary": "https://api.plapi202624081158.com"
+      "primary": "https://api.plapi202624081158.com",
+      "referer": "https://phalang2.live/"
     },
     "changtv": {
       "primary": "https://api.choangtv25.com"
