@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "proxy_enabled": false,
   "worker_proxy_url": "https://sports-proxy.thanh-nguyenhoang12.workers.dev",
   "providers": {
@@ -40,10 +40,10 @@
   },
   "backup_streams": [],
   "app_update": {
-    "version_code": 25,
-    "version_name": "1.0.24",
-    "apk_url": "https://github.com/thanhnguyenhoang/app-releases/releases/download/sports-live-v1.0.24/sport-live-1.0.24.apk",
-    "changelog": "- Giao diện mới: trận đang thi đấu nổi bật màu đỏ, lịch thi đấu theo giờ, thêm mục Tất cả\n- Sửa nguồn Giờ Vàng, Choáng, Xôi Lạc\n- Sửa lỗi văng khi cập nhật trên TV box\n- Nếu báo lỗi khi cài, hãy gỡ ứng dụng cũ rồi cài lại",
+    "version_code": 26,
+    "version_name": "1.0.25",
+    "apk_url": "https://github.com/thanhnguyenhoang/app-releases/releases/download/sports-live-v1.0.25/sport-live-1.0.25.apk",
+    "changelog": "- Các trận đang thi đấu tách thành từng thẻ riêng, dễ nhìn hơn\n- Nếu báo lỗi khi cài, hãy gỡ ứng dụng cũ rồi cài lại",
     "force_update": false
   }
 }
